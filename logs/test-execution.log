@@ -1,0 +1,1172 @@
+2025-10-13 22:34:38,824 INFO  [main] t.tests.basket.AddProductTest - ===== Starting postProducts test =====
+2025-10-13 22:34:40,810 INFO  [main] t.tests.basket.AddProductTest - Adding 2 products to the basket
+2025-10-13 22:34:42,973 INFO  [main] t.tests.basket.AddProductTest - Response received with status code: 201
+2025-10-13 22:34:43,164 INFO  [main] t.tests.basket.AddProductTest - postProducts test completed successfully
+2025-10-13 22:34:43,171 INFO  [main] t.tests.basket.AddProductTest - ===== Starting postInvalidProduct test =====
+2025-10-13 22:34:43,171 WARN  [main] t.tests.basket.AddProductTest - Testing invalid product scenario with productId=9999
+2025-10-13 22:34:43,570 INFO  [main] t.tests.basket.AddProductTest - Response received with status code: 400
+2025-10-13 22:34:43,579 INFO  [main] t.tests.basket.AddProductTest - Error message returned: invalid productId parameter, productId: 9999
+2025-10-13 22:34:43,580 INFO  [main] t.tests.basket.AddProductTest - postInvalidProduct test completed successfully
+2025-10-13 22:34:43,581 INFO  [main] t.tests.basket.AddProductTest - ===== Starting postMaxSizeExceedProduct test =====
+2025-10-13 22:34:43,582 WARN  [main] t.tests.basket.AddProductTest - Testing max-size exceed scenario with 1 products
+2025-10-13 22:34:44,009 INFO  [main] t.tests.basket.AddProductTest - Response received with status code: 400
+2025-10-13 22:34:44,015 INFO  [main] t.tests.basket.AddProductTest - Error message returned: invalid product size, max-size: 10
+2025-10-13 22:34:44,015 INFO  [main] t.tests.basket.AddProductTest - postMaxSizeExceedProduct test completed successfully
+2025-10-13 22:35:44,105 INFO  [main] t.tests.basket.AddProductTest - ===== Starting postProducts test =====
+2025-10-13 22:35:45,709 INFO  [main] t.tests.basket.AddProductTest - Adding 2 products to the basket
+2025-10-13 22:35:46,168 INFO  [main] t.tests.basket.AddProductTest - Response received with status code: 201
+2025-10-13 22:35:46,366 INFO  [main] t.tests.basket.AddProductTest - postProducts test completed successfully
+2025-10-13 22:37:57,535 INFO  [main] t.tests.basket.GetProductTest - Starting test: getProductsWithMissingProductId
+2025-10-13 22:37:59,372 INFO  [main] t.tests.basket.GetProductTest - Sending GET request without productId parameter
+2025-10-13 22:37:59,940 INFO  [main] t.tests.basket.GetProductTest - Response schema validation successful for missing productId scenario
+2025-10-13 22:37:59,951 INFO  [main] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-13 22:37:59,957 INFO  [main] t.tests.basket.GetProductTest - Starting test: getValidProducts
+2025-10-13 22:37:59,958 INFO  [main] t.tests.basket.GetProductTest - Sending GET request for valid products with IDs: 1234, 5678
+2025-10-13 22:38:07,076 INFO  [main] t.tests.basket.GetProductTest - Response schema validation successful
+2025-10-13 22:38:07,095 INFO  [main] t.tests.basket.GetProductTest - All assertions for getValidProducts passed successfully
+2025-10-13 22:38:07,097 INFO  [main] t.tests.basket.GetProductTest - Starting test: getProductsWithInvalidProductId
+2025-10-13 22:38:07,097 INFO  [main] t.tests.basket.GetProductTest - Sending GET request with invalid productId: 9999
+2025-10-13 22:38:07,548 INFO  [main] t.tests.basket.GetProductTest - Response schema validation successful for invalid productId scenario
+2025-10-13 22:38:07,551 INFO  [main] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-13 22:40:59,906 INFO  [main] t.tests.basket.UpdateProductTest - Starting test: updateProducts
+2025-10-13 22:41:01,726 INFO  [main] t.tests.basket.UpdateProductTest - Preparing PUT request to update products with IDs: 1234, 5678
+2025-10-13 22:41:02,184 INFO  [main] t.tests.basket.UpdateProductTest - Product update request completed successfully with status 204
+2025-10-13 22:43:07,406 INFO  [main] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-13 22:43:09,241 INFO  [main] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-13 22:43:09,248 INFO  [main] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-13 22:43:09,682 INFO  [main] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 00:47:15,299 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 2 products to basket
+2025-10-14 00:47:29,357 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 2 products to basket
+2025-10-14 00:47:31,963 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 1 products to basket
+2025-10-14 00:47:32,425 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 1 products to basket
+2025-10-14 01:22:47,851 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 01:22:47,854 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Fetching access token...
+2025-10-14 01:22:47,855 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Sending login request for user: testuser
+2025-10-14 01:22:49,788 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Login response status code: 200
+2025-10-14 01:22:49,827 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Access token retrieved successfully
+2025-10-14 01:22:49,827 INFO  [ForkJoinPool-1-worker-1] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 01:22:49,828 WARN  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Sending GET request with invalid productId: 9999
+2025-10-14 01:22:49,828 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 01:22:50,480 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Schema validation successful for invalid productId scenario
+2025-10-14 01:22:50,491 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 01:22:50,544 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 01:22:50,544 WARN  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Sending GET request without productId parameter
+2025-10-14 01:22:50,544 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 01:22:50,996 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Schema validation successful for missing productId
+2025-10-14 01:22:51,013 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 01:22:51,014 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Preparing GET request for productIds: 1234, 5678
+2025-10-14 01:22:51,014 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 01:22:58,028 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Schema validation successful for getValidProducts
+2025-10-14 01:22:58,036 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 01:25:01,695 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 01:25:01,698 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Fetching access token...
+2025-10-14 01:25:01,699 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Sending login request for user: testuser
+2025-10-14 01:25:03,498 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Login response status code: 200
+2025-10-14 01:25:03,539 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Access token retrieved successfully
+2025-10-14 01:25:03,539 INFO  [ForkJoinPool-1-worker-1] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 01:25:03,540 WARN  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Sending GET request with invalid productId: 9999
+2025-10-14 01:25:03,540 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 01:25:04,120 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Schema validation successful for invalid productId scenario
+2025-10-14 01:25:04,195 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 01:25:04,195 WARN  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Sending GET request without productId parameter
+2025-10-14 01:25:04,195 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 01:25:04,640 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Schema validation successful for missing productId
+2025-10-14 01:25:04,649 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 01:25:04,649 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Preparing GET request for productIds: 1234, 5678
+2025-10-14 01:25:04,649 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 01:25:05,110 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Schema validation successful for getValidProducts
+2025-10-14 01:25:05,118 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 01:25:55,942 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 01:25:55,944 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Fetching access token...
+2025-10-14 01:25:55,945 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Sending login request for user: testuser
+2025-10-14 01:25:57,585 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Login response status code: 200
+2025-10-14 01:25:57,623 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Access token retrieved successfully
+2025-10-14 01:25:57,623 INFO  [ForkJoinPool-1-worker-1] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 01:25:57,624 WARN  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Sending GET request with invalid productId: 9999
+2025-10-14 01:25:57,625 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 01:25:58,222 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Schema validation successful for invalid productId scenario
+2025-10-14 01:25:58,234 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 01:25:58,298 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 01:25:58,298 WARN  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Sending GET request without productId parameter
+2025-10-14 01:25:58,298 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 01:25:58,713 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Schema validation successful for missing productId
+2025-10-14 01:25:58,714 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-14 01:25:58,720 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 01:25:58,720 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Preparing GET request for productIds: 1234, 5678
+2025-10-14 01:25:58,721 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 01:25:59,157 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Schema validation successful for getValidProducts
+2025-10-14 01:25:59,164 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 01:28:55,088 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Starting test: postInvalidProduct
+2025-10-14 01:28:55,090 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - ➡️ Sending POST request to add 1 product(s) to basket
+2025-10-14 01:28:56,899 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 01:28:57,050 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 01:28:57,075 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 01:28:57,129 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Starting test: postMaxSizeExceedProduct
+2025-10-14 01:28:57,129 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - ➡️ Sending POST request to add 1 product(s) to basket
+2025-10-14 01:28:57,590 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 01:28:57,598 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 01:28:57,600 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 01:28:57,606 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Starting test: postProducts
+2025-10-14 01:28:57,606 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - ➡️ Sending POST request to add 2 product(s) to basket
+2025-10-14 01:28:58,069 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 01:28:58,081 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 01:28:58,083 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 01:29:40,576 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Starting test: postInvalidProduct
+2025-10-14 01:29:40,578 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 01:29:42,236 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 01:29:42,382 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 01:29:42,406 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 01:29:42,459 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Starting test: postMaxSizeExceedProduct
+2025-10-14 01:29:42,460 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 01:29:42,889 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 01:29:42,896 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 01:29:42,898 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 01:29:42,906 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Starting test: postProducts
+2025-10-14 01:29:42,906 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 01:29:43,334 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 01:29:43,343 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 01:29:43,345 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 01:31:58,108 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 01:31:58,111 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 01:31:59,879 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 01:32:00,058 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 01:32:00,083 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 01:32:00,138 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 01:32:00,138 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 01:32:00,600 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 01:32:00,608 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 01:32:00,610 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 01:32:00,616 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 01:32:00,616 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 01:32:01,041 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 01:32:01,050 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 01:32:01,051 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 01:35:38,406 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Starting test: updateValidProducts
+2025-10-14 01:35:38,406 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - Starting test: updateInvalidProduct
+2025-10-14 01:35:38,409 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 01:35:38,409 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 01:35:40,248 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 01:35:40,571 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 01:36:27,007 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 01:36:27,007 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 01:36:27,009 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 01:36:27,009 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 01:36:28,616 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 01:36:28,856 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 01:36:58,226 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 01:36:58,228 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 01:37:00,384 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 01:37:10,337 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 01:37:10,339 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 01:37:12,229 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 18:56:37,119 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 18:56:37,119 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 18:56:37,119 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 18:56:37,119 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 18:56:37,123 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 18:56:37,123 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 18:56:37,123 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 18:56:37,124 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 18:56:37,691 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 18:56:39,401 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 18:56:39,402 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 18:56:39,557 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 18:56:39,557 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 18:56:39,557 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 18:56:39,691 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 18:56:39,692 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 18:56:39,692 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 18:56:39,700 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 18:56:39,700 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 18:56:39,700 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 18:56:39,707 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 18:56:39,707 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 18:56:39,820 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 18:56:39,994 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 18:56:40,003 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 18:56:40,004 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 18:56:40,004 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 18:56:40,148 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 18:56:40,151 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 18:56:40,155 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 18:56:40,157 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 18:56:40,162 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 18:56:40,162 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 18:56:40,470 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 18:56:40,629 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 18:56:40,642 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 18:56:40,644 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 18:58:43,488 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 18:58:43,488 INFO  [ForkJoinPool-1-worker-2] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 18:58:45,838 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 18:58:45,839 INFO  [ForkJoinPool-1-worker-2] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 18:59:00,489 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 18:59:00,491 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 18:59:02,063 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 18:59:02,261 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 18:59:02,293 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 18:59:02,345 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 18:59:02,345 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 18:59:02,787 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 18:59:02,793 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 18:59:02,795 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 18:59:02,800 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 18:59:02,800 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 18:59:03,254 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 18:59:03,267 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 18:59:03,269 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 18:59:15,477 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 18:59:15,480 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Fetching access token...
+2025-10-14 18:59:15,481 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Sending login request for user: testuser
+2025-10-14 18:59:17,263 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Login response status code: 200
+2025-10-14 18:59:17,370 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 18:59:17,370 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Fetching access token...
+2025-10-14 18:59:17,370 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Sending login request for user: testuser
+2025-10-14 18:59:17,820 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Login response status code: 200
+2025-10-14 18:59:17,831 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 18:59:17,832 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Fetching access token...
+2025-10-14 18:59:17,832 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Sending login request for user: testuser
+2025-10-14 18:59:18,266 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Login response status code: 200
+2025-10-14 18:59:35,469 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 18:59:35,471 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Fetching access token...
+2025-10-14 18:59:35,472 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Sending login request for user: testuser
+2025-10-14 18:59:37,016 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Login response status code: 200
+2025-10-14 19:02:49,999 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 19:02:50,001 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Fetching access token...
+2025-10-14 19:02:50,002 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Sending login request for user: testuser
+2025-10-14 19:02:51,850 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Login response status code: 200
+2025-10-14 19:10:05,151 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 19:10:05,154 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Fetching access token...
+2025-10-14 19:10:05,156 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Sending login request for user: testuser
+2025-10-14 19:10:07,060 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Login response status code: 200
+2025-10-14 19:10:07,116 INFO  [ForkJoinPool-1-worker-1] com.trendyol.utils.LoggerUtils - [Thread-27] Access token retrieved successfully
+2025-10-14 19:10:07,116 INFO  [ForkJoinPool-1-worker-1] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 19:10:07,118 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Preparing GET request for productIds: 1234, 5678
+2025-10-14 19:10:07,119 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 19:10:07,791 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Schema validation successful for getValidProducts
+2025-10-14 19:10:07,802 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 19:13:11,071 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 19:13:11,075 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:13:13,021 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 19:13:13,212 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 19:13:13,239 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:13:13,294 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 19:13:13,294 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:13:13,770 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 19:13:13,780 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 19:13:13,782 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 19:13:13,789 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 19:13:13,789 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 19:13:14,250 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 19:13:14,266 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 19:13:14,268 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 19:13:38,498 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 19:13:38,498 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 19:13:38,498 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 19:13:38,498 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 19:13:38,502 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:13:38,502 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 19:13:38,503 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 19:13:38,504 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 19:13:39,042 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 19:13:40,683 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 19:13:40,742 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 19:13:40,749 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Access token retrieved successfully
+2025-10-14 19:13:40,749 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 19:13:40,749 WARN  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Sending GET request with invalid productId: 9999
+2025-10-14 19:13:40,750 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 19:13:40,926 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 19:13:40,927 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 19:13:40,927 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 19:13:40,935 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:13:41,001 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 19:13:41,001 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 19:13:41,002 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 19:13:41,002 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:13:41,047 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 19:13:41,218 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Schema validation successful for invalid productId scenario
+2025-10-14 19:13:41,220 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:13:41,227 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 19:13:41,227 WARN  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Sending GET request without productId parameter
+2025-10-14 19:13:41,227 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 19:13:41,444 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 19:13:41,449 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 19:13:41,451 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 19:13:41,456 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 19:13:41,456 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 19:13:41,466 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 19:13:41,681 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Schema validation successful for missing productId
+2025-10-14 19:13:41,683 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-14 19:13:41,689 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 19:13:41,689 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Preparing GET request for productIds: 1234, 5678
+2025-10-14 19:13:41,689 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 19:13:41,917 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 19:13:41,930 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 19:13:41,932 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 19:13:42,147 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Schema validation successful for getValidProducts
+2025-10-14 19:13:42,160 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 19:25:05,130 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 19:25:05,130 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 19:25:05,130 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 19:25:05,130 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 19:25:05,133 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 19:25:05,133 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 19:25:05,133 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:25:05,134 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 19:25:05,690 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 19:25:06,965 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 19:25:06,965 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 19:25:07,004 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Access token retrieved successfully
+2025-10-14 19:25:07,004 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 19:25:07,004 WARN  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Sending GET request with invalid productId: 9999
+2025-10-14 19:25:07,004 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 19:25:07,178 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 19:25:07,193 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:25:07,211 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 19:25:07,211 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 19:25:07,269 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 19:25:07,269 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 19:25:07,270 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:25:07,270 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 19:25:07,304 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 19:25:07,422 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Schema validation successful for invalid productId scenario
+2025-10-14 19:25:07,424 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:25:07,431 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 19:25:07,431 WARN  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Sending GET request without productId parameter
+2025-10-14 19:25:07,431 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 19:25:07,688 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 19:25:07,690 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 19:25:07,695 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 19:25:07,698 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 19:25:07,703 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 19:25:07,703 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 19:25:07,863 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Schema validation successful for missing productId
+2025-10-14 19:25:07,865 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-14 19:25:07,870 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 19:25:07,871 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Preparing GET request for productIds: 1234, 5678
+2025-10-14 19:25:07,871 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 19:25:08,147 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 19:25:08,159 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 19:25:08,161 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 19:25:08,288 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Schema validation successful for getValidProducts
+2025-10-14 19:25:08,295 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 19:29:34,714 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 19:29:34,713 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 19:29:34,713 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 19:29:34,713 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 19:29:34,717 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 19:29:34,717 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:29:34,717 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 19:29:34,718 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 19:29:35,271 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 19:29:36,612 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 19:29:36,612 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 19:29:36,663 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Access token retrieved successfully
+2025-10-14 19:29:36,663 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 19:29:36,664 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 19:29:36,856 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 19:29:36,872 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:29:36,891 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 19:29:36,891 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 19:29:36,954 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 19:29:36,954 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 19:29:36,954 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 19:29:36,955 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:29:36,997 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 19:29:37,100 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:29:37,104 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 19:29:37,105 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 19:29:37,381 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 19:29:37,396 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 19:29:37,403 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 19:29:37,405 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 19:29:37,410 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 19:29:37,410 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 19:29:37,534 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-14 19:29:37,539 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 19:29:37,540 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 19:29:37,823 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 19:29:37,835 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 19:29:37,837 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 19:29:38,001 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 19:44:45,634 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 19:44:45,634 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 19:44:45,635 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 19:44:45,634 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 19:44:45,638 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 19:44:45,638 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 19:44:45,638 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:44:45,639 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 19:44:46,167 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 19:44:47,543 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 19:44:47,543 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 19:44:47,584 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Access token retrieved successfully
+2025-10-14 19:44:47,584 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 19:44:47,585 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 19:44:47,752 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 19:44:47,761 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:44:47,784 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 19:44:47,784 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 19:44:47,838 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 19:44:47,838 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 19:44:47,838 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:44:47,838 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 19:44:47,879 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 19:44:48,037 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:44:48,042 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 19:44:48,042 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 19:44:48,247 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 19:44:48,262 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 19:44:48,266 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 19:44:48,268 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 19:44:48,272 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 19:44:48,272 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 19:44:48,452 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-14 19:44:48,458 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 19:44:48,458 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 19:44:48,693 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 19:44:48,707 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 19:44:48,709 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 19:44:48,900 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 19:47:09,927 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 19:47:09,927 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 19:47:09,927 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 19:47:09,927 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 19:47:09,930 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 19:47:09,930 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:47:09,930 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 19:47:09,931 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 19:47:10,485 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 19:47:12,017 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 19:47:12,017 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 19:47:12,081 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Access token retrieved successfully
+2025-10-14 19:47:12,081 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 19:47:12,082 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 19:47:12,257 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 19:47:12,258 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 19:47:12,258 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 19:47:12,275 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:47:12,340 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 19:47:12,340 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 19:47:12,340 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:47:12,340 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 19:47:12,392 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 19:47:12,565 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:47:12,570 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 19:47:12,570 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 19:47:12,792 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 19:47:12,793 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 19:47:12,799 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 19:47:12,801 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 19:47:12,808 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 19:47:12,808 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 19:47:13,034 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-14 19:47:13,039 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 19:47:13,040 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 19:47:13,268 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 19:47:13,280 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 19:47:13,283 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 19:47:13,525 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 19:52:53,953 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 19:52:53,953 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 19:52:53,953 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 19:52:53,956 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:52:53,956 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 19:52:54,105 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:54,105 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:54,106 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 84aeb1d2-ccf4-4599-88d1-97bf5f545841 not found
+2025-10-14 19:52:54,106 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid c689a16c-c4d1-4939-b7bb-bf7ec50e0d16 not found
+2025-10-14 19:52:54,106 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 19:52:54,106 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:54,106 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid c35b7996-747b-4d79-84d2-e7a6543641a9 not found
+2025-10-14 19:52:54,107 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-32] Fetching access token...
+2025-10-14 19:52:54,107 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-32] Sending login request for user: testuser
+2025-10-14 19:52:54,455 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 19:52:54,456 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:54,456 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid d60ca44e-dfdf-41a0-a4fb-9aa7766f5090 not found
+2025-10-14 19:52:54,787 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,787 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,787 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,787 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,787 ERROR [ForkJoinPool-1-worker-2] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,796 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,796 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,796 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,796 ERROR [ForkJoinPool-1-worker-2] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,796 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,802 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,802 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,802 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,802 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,802 ERROR [ForkJoinPool-1-worker-2] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,806 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,807 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,807 ERROR [ForkJoinPool-1-worker-2] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,807 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:54,807 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,152 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,152 ERROR [ForkJoinPool-1-worker-2] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,152 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,152 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,152 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,156 ERROR [ForkJoinPool-1-worker-2] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,156 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,156 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,156 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,156 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,160 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,160 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,160 ERROR [ForkJoinPool-1-worker-2] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,160 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,160 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,163 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,163 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,164 ERROR [ForkJoinPool-1-worker-2] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,164 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,165 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:56,165 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-32] Login response status code: 200
+2025-10-14 19:52:56,165 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 9229e2ec-c13c-4355-a1bd-c92e8920d60f not found
+2025-10-14 19:52:56,165 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,165 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:56,166 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 7f91cb82-ea41-42ff-9e90-89c33520429f not found
+2025-10-14 19:52:56,166 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 19:52:56,224 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-32] Access token retrieved successfully
+2025-10-14 19:52:56,224 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 19:52:56,224 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:56,224 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 7bf3c4ae-3a22-403e-a91e-eea943030bd6 not found
+2025-10-14 19:52:56,224 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:56,224 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 46173508-9adc-4ca0-a100-e019350b5ef2 not found
+2025-10-14 19:52:56,225 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 19:52:56,237 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,241 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,244 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,247 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,382 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 19:52:56,382 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,382 ERROR [ForkJoinPool-1-worker-1] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,383 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 19:52:56,383 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 19:52:56,389 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:52:56,394 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 19:52:56,394 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 19:52:56,395 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 19:52:56,395 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:52:56,406 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,406 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,411 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,412 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,416 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,417 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,421 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,423 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,504 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 19:52:56,791 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,794 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,797 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,799 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,800 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:56,800 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 9181937a-4102-47a9-8df6-a8f3cfc39131 not found
+2025-10-14 19:52:56,807 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:56,807 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 55819055-3135-4ba6-a36a-1d5bdc612f82 not found
+2025-10-14 19:52:56,809 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:56,809 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 72653147-4aff-4fb4-80eb-57f4730fd243 not found
+2025-10-14 19:52:56,810 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:52:56,812 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:56,813 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 27c0ff1e-62c5-49d5-9750-8d293cfe20a4 not found
+2025-10-14 19:52:56,813 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 19:52:56,813 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:56,813 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid f51d8283-8d95-46af-8df9-2dd7597335ea not found
+2025-10-14 19:52:56,813 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:56,813 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid efa3bbc2-9118-4cfc-8686-a85df9d15ded not found
+2025-10-14 19:52:56,813 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:56,813 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 212b0c7d-0704-4e61-9a54-f6425d9067f8 not found
+2025-10-14 19:52:56,814 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 19:52:56,826 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,830 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,834 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,838 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,955 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,955 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,957 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,957 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,959 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,959 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,961 ERROR [ForkJoinPool-1-worker-5] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,962 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,962 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 19:52:56,962 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 19:52:56,969 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 19:52:56,971 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 19:52:56,973 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 19:52:56,973 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 19:52:56,984 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:56,989 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,011 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,018 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,355 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,358 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,360 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,362 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,362 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:57,362 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid e1486864-9d46-4de6-ac7e-157c26ec12b4 not found
+2025-10-14 19:52:57,366 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:57,366 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 231fe7bf-fd22-4ce3-94b3-6912217ae980 not found
+2025-10-14 19:52:57,368 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:57,368 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 07031948-a272-44f6-a160-eb57bdcf9f7d not found
+2025-10-14 19:52:57,368 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-14 19:52:57,370 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:57,370 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 4e5616fa-2994-4de7-b711-c3ae883b5d55 not found
+2025-10-14 19:52:57,370 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 19:52:57,370 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:57,370 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 8fd9d54d-1054-49b8-848e-b449e0bda91b not found
+2025-10-14 19:52:57,370 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:57,370 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid d823f3c7-1055-41fa-9020-ea6f4ee6fe65 not found
+2025-10-14 19:52:57,371 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:57,371 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 40951d4b-40f5-4b41-8062-3c7bcc33000f not found
+2025-10-14 19:52:57,371 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 19:52:57,379 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,383 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,388 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,391 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,500 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,503 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,505 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,508 ERROR [ForkJoinPool-1-worker-3] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,508 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 19:52:57,521 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 19:52:57,523 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 19:52:57,877 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,879 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,881 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,883 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2025-10-14 19:52:57,884 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:57,884 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 5cea0b8d-e064-4ec5-8802-a9d85c867814 not found
+2025-10-14 19:52:57,891 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:57,892 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid c35750b6-de1d-4fa5-88a8-f03be5dea1cd not found
+2025-10-14 19:52:57,900 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2025-10-14 19:52:57,900 ERROR [ForkJoinPool-1-worker-4] io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 4cf94c38-2527-44e4-8afe-36e6252d4dc8 not found
+2025-10-14 19:52:57,900 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 19:55:11,564 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 19:55:11,564 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 19:55:11,565 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 19:55:11,564 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 19:55:11,568 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 19:55:11,567 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:55:11,567 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 19:55:11,569 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 19:55:12,285 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 19:55:14,107 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 19:55:14,107 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 19:55:14,164 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Access token retrieved successfully
+2025-10-14 19:55:14,165 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 19:55:14,165 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 19:55:14,352 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 19:55:14,354 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 19:55:14,354 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 19:55:14,362 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:55:14,448 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 19:55:14,448 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 19:55:14,451 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 19:55:14,451 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:55:14,507 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 19:55:14,645 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:55:14,652 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 19:55:14,653 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 19:55:14,893 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 19:55:14,900 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 19:55:14,903 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 19:55:14,909 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 19:55:14,909 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 19:55:14,911 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 19:55:15,100 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-14 19:55:15,105 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 19:55:15,105 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 19:55:15,361 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 19:55:15,373 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 19:55:15,375 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 19:55:15,560 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 19:56:12,588 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 19:56:12,588 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 19:56:12,589 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 19:56:12,588 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 19:56:12,592 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 19:56:12,592 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 19:56:12,591 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:56:12,593 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 19:56:13,118 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 19:56:14,561 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 19:56:14,561 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 19:56:14,616 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Access token retrieved successfully
+2025-10-14 19:56:14,616 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 19:56:14,616 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 19:56:14,800 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 19:56:14,801 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 19:56:14,801 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 19:56:14,809 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:56:14,884 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 19:56:14,884 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 19:56:14,884 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 19:56:14,884 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 19:56:14,919 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 19:56:15,080 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 19:56:15,086 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 19:56:15,086 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 19:56:15,351 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 19:56:15,351 INFO  [ForkJoinPool-1-worker-1] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 19:56:15,358 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 19:56:15,359 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 19:56:15,365 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 19:56:15,366 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 19:56:15,559 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-14 19:56:15,564 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 19:56:15,564 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 19:56:15,826 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 19:56:15,836 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 19:56:15,837 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 19:56:16,026 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 20:00:45,552 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 20:00:45,552 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 20:00:45,553 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 20:00:45,552 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 20:00:45,557 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 20:00:45,556 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 20:00:45,556 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 20:00:45,557 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 20:00:46,079 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 20:00:47,601 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 20:00:47,601 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 20:00:47,649 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Access token retrieved successfully
+2025-10-14 20:00:47,650 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 20:00:47,650 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 20:00:47,801 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 20:00:47,801 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 20:00:47,801 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 20:00:47,808 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 20:00:47,879 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 20:00:47,879 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 20:00:47,880 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 20:00:47,880 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 20:00:47,922 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 20:00:48,083 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 20:00:48,088 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 20:00:48,088 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 20:00:48,322 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 20:00:48,322 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 20:00:48,330 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 20:00:48,333 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 20:00:48,339 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 20:00:48,339 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 20:00:48,518 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-14 20:00:48,523 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 20:00:48,523 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 20:00:48,783 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 20:00:48,794 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 20:00:48,796 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 20:00:48,953 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-14 20:09:05,968 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postInvalidProduct  =====
+2025-10-14 20:09:05,968 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Starting test: loginSuccess
+2025-10-14 20:09:05,968 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - =====  Starting test: updateInvalidProduct  =====
+2025-10-14 20:09:05,969 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithInvalidProductId =====
+2025-10-14 20:09:05,971 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-14 20:09:05,972 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Fetching access token...
+2025-10-14 20:09:05,971 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 20:09:05,973 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Sending login request for user: testuser
+2025-10-14 20:09:06,493 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Starting test: loginFailure
+2025-10-14 20:09:08,093 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with invalid product data
+2025-10-14 20:09:08,093 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Login response status code: 200
+2025-10-14 20:09:08,140 INFO  [ForkJoinPool-1-worker-4] com.trendyol.utils.LoggerUtils - [Thread-38] Access token retrieved successfully
+2025-10-14 20:09:08,140 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-14 20:09:08,141 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-14 20:09:08,292 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for invalid product scenario
+2025-10-14 20:09:08,293 INFO  [ForkJoinPool-1-worker-1] trendyol.tests.auth.LoginTest - Login success test completed successfully — status 200 & schema validated
+2025-10-14 20:09:08,293 INFO  [ForkJoinPool-1-worker-5] trendyol.tests.auth.LoginTest - Login failure test completed successfully — status 401 & schema validated
+2025-10-14 20:09:08,300 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for invalid productId error message
+2025-10-14 20:09:08,369 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - =====  Starting test: updateValidProducts  =====
+2025-10-14 20:09:08,369 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-14 20:09:08,369 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postMaxSizeExceedProduct  =====
+2025-10-14 20:09:08,369 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 1 product(s) to basket
+2025-10-14 20:09:08,414 INFO  [ForkJoinPool-1-worker-2] t.tests.basket.UpdateProductTest - Assertion passed for invalid product update scenario
+2025-10-14 20:09:08,580 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for invalid productId error message
+2025-10-14 20:09:08,585 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getProductsWithMissingProductId =====
+2025-10-14 20:09:08,585 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-14 20:09:08,788 INFO  [ForkJoinPool-1-worker-5] t.tests.basket.UpdateProductTest - Basket products updated successfully with status 204
+2025-10-14 20:09:08,811 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent with oversized basket data
+2025-10-14 20:09:08,815 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for basket size exceed scenario
+2025-10-14 20:09:08,817 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Assertion passed for max basket size exceed error message
+2025-10-14 20:09:08,822 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - =====  Starting test: postProducts  =====
+2025-10-14 20:09:08,822 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Sending POST request to add 2 product(s) to basket
+2025-10-14 20:09:09,031 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertion passed for missing productId error message
+2025-10-14 20:09:09,038 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - ===== Starting test: getValidProducts =====
+2025-10-14 20:09:09,038 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-14 20:09:09,272 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - POST request sent to add products to basket
+2025-10-14 20:09:09,285 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - Response schema validation successful for postProducts
+2025-10-14 20:09:09,287 INFO  [ForkJoinPool-1-worker-3] t.tests.basket.AddProductTest - All assertions passed for postProducts
+2025-10-14 20:09:09,495 INFO  [ForkJoinPool-1-worker-4] t.tests.basket.GetProductTest - Assertions for getValidProducts passed successfully
+2025-10-15 00:02:40,077 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Post Basket Response status: 201, Time: 1210ms
+2025-10-15 00:03:17,545 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-15 00:03:17,611 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Fetching access token...
+2025-10-15 00:03:17,611 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:03:17,612 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:03:19,555 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 1085ms
+2025-10-15 00:03:19,555 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 1085ms
+2025-10-15 00:03:19,555 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Response status: 400, Time: 1085ms
+2025-10-15 00:03:19,556 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 1085ms
+2025-10-15 00:03:19,556 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid productId parameter, productId: 9999"}]}
+2025-10-15 00:03:19,556 WARN  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:03:19,603 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Access token retrieved successfully
+2025-10-15 00:03:19,604 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-15 00:03:19,604 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-15 00:03:19,859 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-15 00:03:20,055 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 427ms
+2025-10-15 00:03:20,056 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:03:20,067 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-15 00:03:20,306 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 417ms
+2025-10-15 00:03:20,306 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Put Basket Response status: 204, Time: 418ms
+2025-10-15 00:03:20,306 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid product size, max-size: 10"}]}
+2025-10-15 00:03:20,498 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 411ms
+2025-10-15 00:03:20,498 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: "
+    }
+  ]
+}
+
+2025-10-15 00:03:20,521 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-15 00:03:20,795 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 201, Time: 444ms
+2025-10-15 00:03:20,953 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 200, Time: 413ms
+2025-10-15 00:04:50,294 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Fetching access token...
+2025-10-15 00:04:50,295 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:04:52,193 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 1041ms
+2025-10-15 00:04:52,233 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Access token retrieved successfully
+2025-10-15 00:04:52,233 INFO  [ForkJoinPool-1-worker-1] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-15 00:04:52,236 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-15 00:04:52,711 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 444ms
+2025-10-15 00:04:52,712 WARN  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:05:02,061 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Fetching access token...
+2025-10-15 00:05:02,062 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:05:03,731 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 885ms
+2025-10-15 00:05:03,772 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Access token retrieved successfully
+2025-10-15 00:05:03,772 INFO  [ForkJoinPool-1-worker-1] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-15 00:05:03,775 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-15 00:05:04,267 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 460ms
+2025-10-15 00:05:04,267 WARN  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: "
+    }
+  ]
+}
+
+2025-10-15 00:06:50,703 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Fetching access token...
+2025-10-15 00:06:50,704 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:06:52,679 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 1168ms
+2025-10-15 00:06:52,732 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Access token retrieved successfully
+2025-10-15 00:06:52,732 INFO  [ForkJoinPool-1-worker-1] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-15 00:06:52,734 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-15 00:06:53,289 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 524ms
+2025-10-15 00:06:53,289 WARN  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:07:48,513 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Fetching access token...
+2025-10-15 00:07:48,515 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:07:50,183 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 907ms
+2025-10-15 00:07:50,221 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Access token retrieved successfully
+2025-10-15 00:07:50,221 INFO  [ForkJoinPool-1-worker-1] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-15 00:07:50,222 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-15 00:07:50,677 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 429ms
+2025-10-15 00:07:50,678 WARN  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: "
+    }
+  ]
+}
+
+2025-10-15 00:15:52,843 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Fetching access token...
+2025-10-15 00:15:52,844 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:15:54,736 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 1100ms
+2025-10-15 00:15:54,779 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Access token retrieved successfully
+2025-10-15 00:15:54,779 INFO  [ForkJoinPool-1-worker-1] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-15 00:15:54,781 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-15 00:15:55,256 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 451ms
+2025-10-15 00:15:55,257 WARN  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: "
+    }
+  ]
+}
+
+2025-10-15 00:16:52,387 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-15 00:16:52,781 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Fetching access token...
+2025-10-15 00:16:52,781 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:16:52,781 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:16:54,121 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Response status: 400, Time: 717ms
+2025-10-15 00:16:54,121 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 717ms
+2025-10-15 00:16:54,121 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 717ms
+2025-10-15 00:16:54,121 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 717ms
+2025-10-15 00:16:54,121 WARN  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:16:54,121 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid productId parameter, productId: 9999"}]}
+2025-10-15 00:16:54,149 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Access token retrieved successfully
+2025-10-15 00:16:54,149 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-15 00:16:54,149 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-15 00:16:54,375 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-15 00:16:54,581 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 412ms
+2025-10-15 00:16:54,581 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:16:54,590 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-15 00:16:54,813 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Put Basket Response status: 204, Time: 417ms
+2025-10-15 00:16:54,823 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 426ms
+2025-10-15 00:16:54,824 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid product size, max-size: 10"}]}
+2025-10-15 00:16:55,029 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 423ms
+2025-10-15 00:16:55,029 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: "
+    }
+  ]
+}
+
+2025-10-15 00:16:55,038 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-15 00:16:55,300 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 201, Time: 440ms
+2025-10-15 00:16:55,470 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 200, Time: 417ms
+2025-10-15 00:21:02,560 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-15 00:21:02,899 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:21:02,899 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Fetching access token...
+2025-10-15 00:21:02,899 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:21:03,135 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.AuthClient - Sending login request for user: testuser1
+2025-10-15 00:21:04,651 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Response status: 400, Time: 1124ms
+2025-10-15 00:21:04,651 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.AuthClient - Login Response status: 401, Time: 1124ms
+2025-10-15 00:21:04,651 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 1124ms
+2025-10-15 00:21:04,652 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 1124ms
+2025-10-15 00:21:04,652 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 1124ms
+2025-10-15 00:21:04,652 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid productId parameter, productId: 9999"}]}
+2025-10-15 00:21:04,652 WARN  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:21:04,712 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Access token retrieved successfully
+2025-10-15 00:21:04,712 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-15 00:21:04,713 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-15 00:21:04,765 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-15 00:21:05,150 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 415ms
+2025-10-15 00:21:05,151 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:21:05,165 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-15 00:21:05,189 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Put Basket Response status: 204, Time: 407ms
+2025-10-15 00:21:05,356 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 428ms
+2025-10-15 00:21:05,357 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid product size, max-size: 10"}]}
+2025-10-15 00:21:05,626 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 439ms
+2025-10-15 00:21:05,626 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: "
+    }
+  ]
+}
+
+2025-10-15 00:21:05,638 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-15 00:21:05,801 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 201, Time: 419ms
+2025-10-15 00:21:06,095 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 200, Time: 442ms
+2025-10-15 00:21:54,574 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser1
+2025-10-15 00:21:56,214 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 401, Time: 944ms
+2025-10-15 00:24:57,645 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-15 00:24:57,982 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:24:57,982 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Fetching access token...
+2025-10-15 00:24:57,982 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:24:58,219 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.AuthClient - Sending login request for user: testuser1
+2025-10-15 00:24:59,679 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.AuthClient - Login Response status: 401, Time: 1125ms
+2025-10-15 00:24:59,680 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 1125ms
+2025-10-15 00:24:59,680 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 1125ms
+2025-10-15 00:24:59,680 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 1125ms
+2025-10-15 00:24:59,680 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Response status: 400, Time: 1125ms
+2025-10-15 00:24:59,680 ERROR [ForkJoinPool-1-worker-5] com.trendyol.clients.AuthClient - Login Request failed: {"errors":[{"message":"Invalid username or password"}]}
+2025-10-15 00:24:59,680 WARN  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:24:59,680 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid productId parameter, productId: 9999"}]}
+2025-10-15 00:24:59,720 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Access token retrieved successfully
+2025-10-15 00:24:59,720 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-15 00:24:59,721 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-15 00:24:59,985 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-15 00:25:00,192 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 453ms
+2025-10-15 00:25:00,193 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:25:00,204 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-15 00:25:00,459 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.BasketClient - Put Basket Response status: 204, Time: 457ms
+2025-10-15 00:25:00,459 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 458ms
+2025-10-15 00:25:00,459 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid product size, max-size: 10"}]}
+2025-10-15 00:25:00,702 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 479ms
+2025-10-15 00:25:00,703 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: "
+    }
+  ]
+}
+
+2025-10-15 00:25:00,718 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-15 00:25:00,956 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 201, Time: 463ms
+2025-10-15 00:25:01,136 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 200, Time: 405ms
+2025-10-15 00:35:55,923 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-15 00:35:56,275 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:35:56,275 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Fetching access token...
+2025-10-15 00:35:56,276 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:35:56,536 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.AuthClient - Sending login request for user: testuser1
+2025-10-15 00:35:58,004 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 1121ms
+2025-10-15 00:35:58,004 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Response status: 400, Time: 1121ms
+2025-10-15 00:35:58,004 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 1121ms
+2025-10-15 00:35:58,004 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 1121ms
+2025-10-15 00:35:58,004 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.AuthClient - Login Response status: 401, Time: 1121ms
+2025-10-15 00:35:58,004 WARN  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:35:58,005 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid productId parameter, productId: 9999"}]}
+2025-10-15 00:35:58,005 ERROR [ForkJoinPool-1-worker-5] com.trendyol.clients.AuthClient - Login Request failed: {"errors":[{"message":"Invalid username or password"}]}
+2025-10-15 00:35:58,040 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Access token retrieved successfully
+2025-10-15 00:35:58,040 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-15 00:35:58,041 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-15 00:35:58,293 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-15 00:35:58,463 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 407ms
+2025-10-15 00:35:58,463 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:35:58,474 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-15 00:35:58,725 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Put Basket Response status: 204, Time: 413ms
+2025-10-15 00:35:58,734 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 423ms
+2025-10-15 00:35:58,735 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid product size, max-size: 10"}]}
+2025-10-15 00:35:58,886 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 400ms
+2025-10-15 00:35:58,886 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: "
+    }
+  ]
+}
+
+2025-10-15 00:35:58,898 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-15 00:35:59,173 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 201, Time: 405ms
+2025-10-15 00:35:59,323 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 200, Time: 409ms
+2025-10-15 00:36:28,434 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Sending PUT request to update 1 product(s) in basket
+2025-10-15 00:36:28,757 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:36:28,757 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Fetching access token...
+2025-10-15 00:36:28,757 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Sending login request for user: testuser
+2025-10-15 00:36:28,978 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.AuthClient - Sending login request for user: testuser1
+2025-10-15 00:36:30,235 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 885ms
+2025-10-15 00:36:30,235 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.AuthClient - Login Response status: 401, Time: 885ms
+2025-10-15 00:36:30,236 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 885ms
+2025-10-15 00:36:30,236 INFO  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Response status: 400, Time: 885ms
+2025-10-15 00:36:30,236 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Login Response status: 200, Time: 885ms
+2025-10-15 00:36:30,236 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid productId parameter, productId: 9999"}]}
+2025-10-15 00:36:30,236 ERROR [ForkJoinPool-1-worker-5] com.trendyol.clients.AuthClient - Login Request failed: {"errors":[{"message":"Invalid username or password"}]}
+2025-10-15 00:36:30,236 WARN  [ForkJoinPool-1-worker-2] com.trendyol.clients.BasketClient - Put Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:36:30,274 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.AuthClient - Access token retrieved successfully
+2025-10-15 00:36:30,275 INFO  [ForkJoinPool-1-worker-4] trendyol.base.BaseTest - retrieved token: jwt_token_here
+2025-10-15 00:36:30,275 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 9999 | merchantId: 1234567
+2025-10-15 00:36:30,523 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Sending PUT request to update 2 product(s) in basket
+2025-10-15 00:36:30,704 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 412ms
+2025-10-15 00:36:30,704 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: 9999"
+    }
+  ]
+}
+
+2025-10-15 00:36:30,716 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: null | merchantId: 1234567
+2025-10-15 00:36:30,936 INFO  [ForkJoinPool-1-worker-5] com.trendyol.clients.BasketClient - Put Basket Response status: 204, Time: 391ms
+2025-10-15 00:36:30,960 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 400, Time: 414ms
+2025-10-15 00:36:30,960 WARN  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Request failed: {"errors":[{"message":"invalid product size, max-size: 10"}]}
+2025-10-15 00:36:31,139 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 400, Time: 405ms
+2025-10-15 00:36:31,140 WARN  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Request failed: {
+  "errors": [
+    {
+      "message": "invalid productId parameter, productId: "
+    }
+  ]
+}
+
+2025-10-15 00:36:31,154 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Sending GET request to retrieve basket for productIds: 1234,5678 | merchantId: 1234567
+2025-10-15 00:36:31,394 INFO  [ForkJoinPool-1-worker-3] com.trendyol.clients.BasketClient - Post Basket Response status: 201, Time: 396ms
+2025-10-15 00:36:31,580 INFO  [ForkJoinPool-1-worker-4] com.trendyol.clients.BasketClient - Get Basket Response status: 200, Time: 410ms
+2025-10-15 00:39:31,253 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Sending login request for user: testuser1
+2025-10-15 00:39:33,078 INFO  [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Response status: 401, Time: 1060ms
+2025-10-15 00:39:33,079 ERROR [ForkJoinPool-1-worker-1] com.trendyol.clients.AuthClient - Login Request failed: {"errors":[{"message":"Invalid username or password"}]}

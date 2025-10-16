@@ -1,0 +1,15 @@
+com/trendyol/models/response/basket/BasketResponse$ProductResponse.class
+com/trendyol/models/response/LoginResponse.class
+com/trendyol/models/request/basket/BasketPostRequest$BasketPostRequestBuilder.class
+com/trendyol/utils/TestData.class
+com/trendyol/models/response/ErrorResponse$ErrorItem.class
+com/trendyol/models/request/LoginRequest.class
+com/trendyol/models/request/basket/BasketPostRequest.class
+com/trendyol/utils/ConfigReader.class
+com/trendyol/clients/BaseApiClient.class
+com/trendyol/clients/BasketClient.class
+com/trendyol/models/response/basket/BasketGetResponse.class
+com/trendyol/models/response/ErrorResponse.class
+com/trendyol/clients/AuthClient.class
+com/trendyol/models/response/basket/BasketResponse.class
+com/trendyol/models/request/LoginRequest$LoginRequestBuilder.class

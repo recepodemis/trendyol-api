@@ -1,0 +1,11 @@
+/Users/recepodemis/Desktop/trendyol/src/main/java/com/trendyol/clients/AuthClient.java
+/Users/recepodemis/Desktop/trendyol/src/main/java/com/trendyol/clients/BaseApiClient.java
+/Users/recepodemis/Desktop/trendyol/src/main/java/com/trendyol/clients/BasketClient.java
+/Users/recepodemis/Desktop/trendyol/src/main/java/com/trendyol/models/request/LoginRequest.java
+/Users/recepodemis/Desktop/trendyol/src/main/java/com/trendyol/models/request/basket/BasketPostRequest.java
+/Users/recepodemis/Desktop/trendyol/src/main/java/com/trendyol/models/response/ErrorResponse.java
+/Users/recepodemis/Desktop/trendyol/src/main/java/com/trendyol/models/response/LoginResponse.java
+/Users/recepodemis/Desktop/trendyol/src/main/java/com/trendyol/models/response/basket/BasketGetResponse.java
+/Users/recepodemis/Desktop/trendyol/src/main/java/com/trendyol/models/response/basket/BasketResponse.java
+/Users/recepodemis/Desktop/trendyol/src/main/java/com/trendyol/utils/ConfigReader.java
+/Users/recepodemis/Desktop/trendyol/src/main/java/com/trendyol/utils/TestData.java

@@ -1,0 +1,5 @@
+trendyol/tests/basket/GetProductTest.class
+trendyol/tests/auth/LoginTest.class
+trendyol/tests/basket/AddProductTest.class
+trendyol/tests/basket/UpdateProductTest.class
+trendyol/base/BaseTest.class
